@@ -168,7 +168,7 @@ matplotlib-inline
 mdurl==0.1.2
 medspacy_quickumls==3.2
 medspacy_unqlite==0.9.6
-mem0ai==0.1.48
+mem0ai==2.0.0b2
 metapub==0.5.12
 mizani==0.13.1
 mmh3==5.0.1

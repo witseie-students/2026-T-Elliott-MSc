@@ -227,7 +227,7 @@ protobuf==5.29.3
 psutil
 ptyprocess
 pure_eval
-pyarrow==17.0.0
+pyarrow==23.0.1
 pyasn1==0.6.1
 pyasn1_modules==0.4.1
 pycparser

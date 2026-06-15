@@ -317,7 +317,7 @@ tiktoken==0.7.0
 tokenizers==0.19.1
 tomli==2.2.1
 tomli_w==1.2.0
-torch==2.4.0
+torch==2.12.0
 tornado
 tqdm
 traitlets
